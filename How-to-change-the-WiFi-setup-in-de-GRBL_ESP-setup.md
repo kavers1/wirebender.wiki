@@ -2,6 +2,6 @@ By default the GRBL_ESP code will create a WiFi access point called grbl_esp. Th
 If you want your ESP to connect to your own network, you can do this in different ways
 * Install the Web_UI interface, connect to the website on the ESP and change the WiFi setting there
 * Use a terminal and enter the following commands
-** [ESP100]YourSSID
-** [ESP101]YourPassword
-** [ESP110]STA
+  * [ESP100]YourSSID
+  * [ESP101]YourPassword
+  * [ESP110]STA
