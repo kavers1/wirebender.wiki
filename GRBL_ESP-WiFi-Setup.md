@@ -5,3 +5,5 @@ By default the GRBL_ESP code will create a WiFi access point called grbl_esp. Th
   * [ESP100]YourSSID
   * [ESP101]YourPassword
   * [ESP110]STA
+
+Source : https://github.com/bdring/Grbl_Esp32/wiki/Setting-up-the-Wifi-Network
