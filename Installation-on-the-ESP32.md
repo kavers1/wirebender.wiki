@@ -1,21 +1,21 @@
 This is a very compacted installation guide. Details will be added later on.
 
-# Developement environment
+# Development environment
 The IDE of choice is Visual Studio Code (aka VSC) with the Platform.IO plugin.
 Download and install VSC from https://code.visualstudio.com/download
-When you have it running, open the Extention Manager and search for the PlatformIO IDE extention
-Install the extention. After it's done its thing you'll need to restart VSC
+When you have it running, open the Extension Manager and search for the PlatformIO IDE extension
+Install the extension. After it's done its thing you'll need to restart VSC
 
 # Get the project
 Go to https://github.com/bdring/Grbl_Esp32 and either do a clone of the project to your local disk or download it in ZIP format and unpack.
-As an alternative you can install the GitHub extnetion and do a clone vithin VSC.
+As an alternative you can install the GitHub extension and do a clone within VSC.
 
 # Open the project
 In VSC go the the PlatformIO home page and click on Open Project. Go to the folder where you placed the project and open it. VSC will index all the code and get everything ready.
 
 # Compile and download
 In the toolbar at the bottom left click on the PlatformIO Build button. After a little while you should get a SUCCESS message. In case you do get errors, check them out carefully and fix them.
-Now you are ready to connect the ESP32 WROVER to the compoter. Make sure you use a good quality cable. A cheapo charging cable will not work. Wait for a couple of seconds to get the computer to detect the device. Now click on the PlatformIO Upload botton in the toolbar at the bottom left. After a little while you'll see a SUCCESS message. In case you do get errors, read them carefully and fiw them.
+Now you are ready to connect the ESP32 WROVER to the computer. Make sure you use a good quality cable. A cheapo charging cable will not work. Wait for a couple of seconds to get the computer to detect the device. Now click on the PlatformIO Upload button in the toolbar at the bottom left. After a little while you'll see a SUCCESS message. In case you do get errors, read them carefully and fix them.
 Once the download is done, you'll see a WiFi access point call grbl_esp appear in the WiFi connector of your computer/phone.
 
 # Connect to the ESP32
